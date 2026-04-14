@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qahwatuna | The Ultimate Coffee Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="loading">
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader-content">
+            <div class="coffee-cup">
+                <div class="steam"></div>
+            </div>
+            <p>Brewing Excellence...</p>
+        </div>
+    </div>
+
+    <!-- Scroll to Top -->
+    <button id="backToTop" title="Back to Top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Navigation Island -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">Qahwa<span>tuna.</span></a>
+            <nav class="nav-links">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link">Home</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Connect</a></li>
+                </ul>
+                <div class="nav-indicator"></div>
+            </nav>
+            <div class="nav-actions">
+                <button class="cart-btn magnetic"><i class="fas fa-shopping-bag"></i><span>2</span></button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="typing-container">Savor the <br><span id="typing-text"></span></h1>
+                    <p>Where every bean tells a story. Qahwatuna is a sanctuary for those who seek the extraordinary in every sip.</p>
+                    <div class="hero-btns">
+                        <a href="#menu" class="btn magnetic">Explore Menu</a>
+                        <a href="#about" class="btn btn-outline magnetic">Our Story</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <span>SCROLL</span>
+                <div class="line"></div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image reveal-left">
+                        <div class="img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="Cafe Interior">
+                            <div class="experience-badge">
+                                <h3>13+</h3>
+                                <p>Years of Art</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-content reveal-right">
+                        <span class="sub-title">CRAFTING MOMENTS</span>
+                        <h2 class="section-title">Since 2010.</h2>
+                        <p>We don't just serve coffee; we curate experiences. From the misty mountains of Ethiopia to your cup, we ensure every step is steeped in excellence.</p>
+                        <div class="about-features">
+                            <div class="feature-card">
+                                <div class="icon"><i class="fas fa-seedling"></i></div>
+                                <h3>Organic Origin</h3>
+                                <p>100% sustainable and ethically sourced beans.</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="icon"><i class="fas fa-medal"></i></div>
+                                <h3>Award Winning</h3>
+                                <p>Voted best specialty cafe for 3 consecutive years.</p>
+                            </div>
+                        </div>
+                        <a href="#menu" class="text-link">Our specialized process <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="sub-title">THE COLLECTION</span>
+                    <h2 class="section-title">Signature Brews</h2>
+                </div>
+                
+                <div class="menu-filters">
+                    <button class="filter-btn active" data-filter="all">All Items</button>
+                    <button class="filter-btn" data-filter="hot">Hot Selection</button>
+                    <button class="filter-btn" data-filter="cold">Special Iced</button>
+                    <button class="filter-btn" data-filter="bakery">Bakery</button>
+                </div>
+
+                <div class="menu-grid">
+                    <!-- Item 1 -->
+                    <div class="menu-item card-3d" data-category="hot">
+                        <div class="item-img">
+                            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800" alt="Espresso">
+                            <div class="item-tag">Hot</div>
+                        </div>
+                        <div class="menu-content">
+                            <h3>Double Espresso <span>$18</span></h3>
+                            <p>Pure intensity with a golden crema.</p>
+                            <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="menu-item card-3d" data-category="hot">
+                        <div class="item-img">
+                            <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=800" alt="Latte">
+                            <div class="item-tag">Creamy</div>
+                        </div>
+                        <div class="menu-content">
+                            <h3>Caramel Latte <span>$24</span></h3>
+                            <p>Silky milk with a hint of artisan caramel.</p>
+                            <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="menu-item card-3d" data-category="cold">
+                        <div class="item-img">
+                            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=800" alt="Iced Coffee">
+                            <div class="item-tag">Cold</div>
+                        </div>
+                        <div class="menu-content">
+                            <h3>V60 Cold Brew <span>$28</span></h3>
+                            <p>Slow dripped for 12 hours for maximum clarity.</p>
+                            <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="menu-item card-3d" data-category="bakery">
+                        <div class="item-img">
+                            <img src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?w=800" alt="Croissant">
+                            <div class="item-tag">Fresh</div>
+                        </div>
+                        <div class="menu-content">
+                            <h3>Butter Croissant <span>$15</span></h3>
+                            <p>Flaky, buttery layers baked every morning.</p>
+                            <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="menu-item card-3d" data-category="cold">
+                        <div class="item-img">
+                            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800" alt="Iced Latte">
+                            <div class="item-tag">New</div>
+                        </div>
+                        <div class="menu-content">
+                            <h3>Spanish Iced Latte <span>$32</span></h3>
+                            <p>Our signature sweetened iced latte.</p>
+                            <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                    <!-- Item 6 -->
+                    <div class="menu-item card-3d" data-category="bakery">
+                        <div class="item-img">
+                            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=800" alt="Cookies">
+                            <div class="item-tag">Bestseller</div>
+                        </div>
+                        <div class="menu-content">
+                            <h3>Choco Chunk Cookie <span>$12</span></h3>
+                            <p>Soft-baked with dark Belgian chocolate.</p>
+                            <button class="add-to-cart"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="sub-title">INSTAGRAMMABLE</span>
+                    <h2 class="section-title">The Vibe</h2>
+                </div>
+                <div class="gallery-mosaic">
+                    <div class="gallery-item large reveal">
+                        <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=1200&q=80" alt="Coffee Vibe">
+                    </div>
+                    <div class="gallery-item vertical reveal">
+                        <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?auto=format&fit=crop&w=800&q=80" alt="Coffee Art">
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=80" alt="Interior">
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=800&q=80" alt="Preparation">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact-card">
+                    <div class="contact-info">
+                        <span class="sub-title">VISIT US</span>
+                        <h2>Let's talk Coffee.</h2>
+                        <ul class="contact-list">
+                            <li>
+                                <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>King Abdullah Rd, District 5, Riyadh</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="icon"><i class="fas fa-phone"></i></div>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>+966 12 345 6789</p>
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="social-links">
+                            <a href="#" class="magnetic"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="magnetic"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="magnetic"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3621.7!2d46.67!3d24.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0!2zMjTCsDQ4JzQ5LjgiTiA0NiwzOSc1Miw4IkU!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus" width="100%" height="100%" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">Qahwa<span>tuna.</span></a>
+                    <p>Crafting excellence since 2010. Your daily sanctuary for the finest specialty coffee.</p>
+                </div>
+                <div class="footer-nav">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#about">Story</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Visit</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Join our club for exclusive tastings.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address">
+                        <button type="submit">JOIN</button>
+                    </form>
+                </div>
+            </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 All rights reserved — Developed by <span class="dev-name">Nour Wael</span></p>
+                </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
